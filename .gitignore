@@ -1,0 +1,74 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Env
+venv/
+env/
+ENV/
+
+# Docker
+.env
+docker-compose.override.yml
+
+# IDE
+.vscode/
+.idea/
+
+# Large Models (Exclude these!)
+*.pkl
+*.bin
+*.h5
+*.onnx
+*.pt
+*.pth
+shelLM/
+waf/
+ecommerce/models/
+
+# Specific large files found
+waf_bypass_detector_complete.pkl
+waf_feature_extractor.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Frontend
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+
+# Database
+*.db
+!Thumbs.db
+*.sqlite3
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
